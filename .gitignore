@@ -1,0 +1,24 @@
+@"
+# Go
+*.exe
+*.test
+*.out
+/bin/
+vendor/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+*.pem
+*.key
+"@ | Set-Content -Encoding utf8 .gitignore
+
+@"
+# mcplab
+Lab: Confused Deputy and Token Scoping for MCP servers, written in Go.
+"@ | Set-Content -Encoding utf8 README.md
