@@ -1,1 +1,1 @@
-# Token-Scoping-for-Confused-Deputy-Problem-
+# Token-Scoping-for-Confused-Deputy
